@@ -1,2 +1,2 @@
 [template]
-exclude = [".circleci/config.yml"]
+exclude = [".circleci/config.yml", ".github/workflows/Integration.yml", ".github/workflows/Static.yml"]
